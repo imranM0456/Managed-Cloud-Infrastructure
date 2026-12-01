@@ -19,7 +19,7 @@ resource "azurerm_linux_virtual_machine" "lab" {
   name                = "vm-azure-infra-lab"
   resource_group_name = var.resource_group_name
   location            = var.location
-  size                = "Standard_D2_v3"
+  size                = "Standard_D2as_v7"
 
   admin_username                  = "azureadmin"
   disable_password_authentication = true
@@ -41,7 +41,7 @@ resource "azurerm_linux_virtual_machine" "lab" {
   source_image_reference {
     publisher = "Canonical"
     offer     = "0001-com-ubuntu-server-jammy"
-    sku       = "22_04-lts"
+    sku       = "22_04-lts-gen2"
     version   = "latest"
   }
 

@@ -2,7 +2,7 @@
 variable "location" {
   description = "Azure region for the infrastructure lab"
   type        = string
-  default     = "uaenorth"
+  default     = "australiaeast"
 }
 
 variable "resource_group_name" {
