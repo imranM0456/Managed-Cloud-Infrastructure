@@ -1,3 +1,4 @@
+
 resource "azurerm_network_interface" "vm" {
   name                = "nic-azure-infra-lab"
   location            = var.location
@@ -43,6 +44,10 @@ resource "azurerm_linux_virtual_machine" "lab" {
     offer     = "0001-com-ubuntu-server-jammy"
     sku       = "22_04-lts"
     version   = "latest"
+  }
+
+  identity {
+    type = "SystemAssigned"
   }
 
   tags = {
