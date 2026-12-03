@@ -1,4 +1,3 @@
-
 resource "azurerm_key_vault" "lab" {
   name                = "kv-azure-infra-lab-2026"
   location            = var.location
@@ -19,3 +18,5 @@ resource "azurerm_key_vault" "lab" {
     ManagedBy   = "Terraform"
   }
 }
+
+data "azurerm_client_config" "me" {}
