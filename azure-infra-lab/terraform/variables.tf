@@ -10,3 +10,9 @@ variable "resource_group_name" {
   type        = string
   default     = "rg-azure-infra-lab"
 }
+
+variable "deployment_user_object_id" {
+  description = "Object ID of the user managing Key Vault secrets"
+  type        = string
+  default     = null
+}
