@@ -2,7 +2,7 @@
 resource "azurerm_public_ip" "nat" {
   name                = "pip-nat-gateway"
   location            = var.location
-  resource_group_name = var.resource_group_name
+  resource_group_name = var.azurerm_resource_group.lab.name
   allocation_method   = "Static"
   sku                 = "Standard"
 
@@ -16,7 +16,7 @@ resource "azurerm_public_ip" "nat" {
 resource "azurerm_nat_gateway" "lab" {
   name                    = "nat-azure-infra-lab"
   location                = var.location
-  resource_group_name     = var.resource_group_name
+  resource_group_name     = var.azurerm_resource_group.lab.name
   sku_name                = "Standard"
   idle_timeout_in_minutes = 10
 
