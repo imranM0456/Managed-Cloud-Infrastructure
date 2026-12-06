@@ -2,7 +2,7 @@
 resource "azurerm_network_interface" "vm" {
   name                = "nic-azure-infra-lab"
   location            = var.location
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
 
   ip_configuration {
     name                          = "internal"
@@ -18,7 +18,7 @@ resource "azurerm_network_interface" "vm" {
 
 resource "azurerm_linux_virtual_machine" "lab" {
   name                = "vm-azure-infra-lab"
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
   location            = var.location
   size                = "Standard_D2as_v7"
 

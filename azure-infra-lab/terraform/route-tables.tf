@@ -2,7 +2,7 @@
 resource "azurerm_route_table" "app" {
   name                = "rt-app"
   location            = var.location
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
 
   tags = {
     Environment = "Lab"

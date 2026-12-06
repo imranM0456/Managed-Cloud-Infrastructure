@@ -1,6 +1,6 @@
 resource "azurerm_storage_account" "lab" {
   name                     = "stinfra2026lab001"
-  resource_group_name      = var.resource_group_name
+  resource_group_name      = azurerm_resource_group.lab.name
   location                 = var.location
   account_tier             = "Standard"
   account_replication_type = "LRS"
@@ -17,7 +17,7 @@ resource "azurerm_storage_account" "lab" {
 resource "azurerm_private_endpoint" "storage_blob" {
   name                = "pe-storage-blob"
   location            = var.location
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
   subnet_id           = azurerm_subnet.private_endpoints.id
 
   private_service_connection {
@@ -40,5 +40,5 @@ resource "azurerm_private_endpoint" "storage_blob" {
 
 resource "azurerm_private_dns_zone" "storage_blob" {
   name                = "privatelink.blob.core.windows.net"
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
 }

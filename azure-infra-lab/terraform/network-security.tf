@@ -2,7 +2,7 @@
 resource "azurerm_network_security_group" "management" {
   name                = "nsg-management"
   location            = var.location
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
 
   tags = {
     Environment = "Lab"
@@ -13,7 +13,7 @@ resource "azurerm_network_security_group" "management" {
 resource "azurerm_network_security_group" "app" {
   name                = "nsg-app"
   location            = var.location
-  resource_group_name = var.resource_group_name
+  resource_group_name = azurerm_resource_group.lab.name
 
   tags = {
     Environment = "Lab"
