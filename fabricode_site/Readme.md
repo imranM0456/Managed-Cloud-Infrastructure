@@ -7,7 +7,7 @@
 ## Team (to confirm in writing)
 - Rain: CTO, architecture, platform, delivery
 - Azure architect partner: design, delivery, support cover
-- Imran Kalam: security operations, Sentinel, vulnerability management
+- immaad: security operations, Sentinel, vulnerability management
 
 ## Plans on the website
 - Security review: fixed price, quoted
@@ -17,7 +17,7 @@
 ## Step 0: Fix the basics
 - [ ] ★ Add email and booking link to the website
 - [ ] ★ Upload the new index.html and test every button
-- [ ] ★ Check Imran Kalam's contract allows side work; no AV code or data
+- [ ] ★ Check Imaads's contract allows side work; 
 - [ ] ★ Agree roles, money split, tool ownership and exit
 - [ ] Check insurance covers managed security work
 
